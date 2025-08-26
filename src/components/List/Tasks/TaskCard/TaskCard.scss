@@ -35,7 +35,7 @@
 
 .task-text.completed {
   text-decoration: line-through;
-  color: #999;
+  color: var(--task-text);
 }
 
 .status {
@@ -44,9 +44,9 @@
 }
 
 .status-completed {
-  color: #4caf50;
+  color: var(--task-status-completed);
 }
 
 .status-pending {
-  color: #ff9800;
+  color: var(--task-status-pending);
 }

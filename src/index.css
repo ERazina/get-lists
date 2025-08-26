@@ -5,6 +5,10 @@
   --pagination-accent-hover: #7c3aed;
   --pagination-disabled: #cccccc;
   --pagination-btn-text: #ffffff;
+
+  --task-status-pending: #ff9800;
+  --task-status-completed: #4caf50;
+  --task-text: #999999;
 }
 
 :root[main-theme="light"] {

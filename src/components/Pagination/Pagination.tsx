@@ -18,7 +18,7 @@ export const Pagination = observer(() => {
   return (
     <div className="pagination">
       <button className="btn" onClick={handlePrev} disabled={store.page <= 1}>
-        ← Предыдущие
+        Предыдущие
       </button>
       <span>
         Страница {store.page} из {store.totalPages}
@@ -28,7 +28,7 @@ export const Pagination = observer(() => {
         onClick={handleNext}
         disabled={store.page >= store.totalPages}
       >
-        Следующие →
+        Следующие
       </button>
     </div>
   );
