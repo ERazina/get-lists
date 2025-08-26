@@ -1,0 +1,26 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+
+  .btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--pagination-accent);
+    color: var(--pagination-btn-text);
+    cursor: pointer;
+    transition: 0.2s;
+
+    &:disabled {
+      background-color: var(--pagination-disabled);
+      cursor: not-allowed;
+    }
+
+    &:hover:not(:disabled) {
+      background-color: var(--pagination-accent-hover);
+    }
+  }
+}

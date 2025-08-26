@@ -1,0 +1,30 @@
+.quote-card {
+  background: var(--quote-bg);
+  border-left: 4px solid var(--quote-border);
+  border-radius: 8px;
+  padding: 16px 24px;
+  margin: 12px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px var(--quote-hover-shadow);
+  }
+
+  .quote-text {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: var(--quote-text);
+    margin-bottom: 8px;
+  }
+
+  .quote-author {
+    text-align: right;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--quote-author);
+  }
+}
